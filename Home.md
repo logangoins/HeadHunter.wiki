@@ -12,7 +12,7 @@ HeadHunter is meant to only run on GNU/Linux based attack hosts. HeadHunter is s
 The HeadHunter reverse shell server can compile and run with full functionality even if you don't have any of these dependencies, but they are highly recommended to increase HeadHunter's functionality. 
 
 ## Other Notes
-The HeadHunter reverse shell handler is a viable alternative to the netcat connection handler (nc -lvnp). In fact, a large portion of the code is inspired by it. HeadHunter works with all the reverse shell payloads that netcat is compatible with. (Powershell, php, ruby, python, bash, etc.)  Unlike netcat, the plan is for HeadHunter to act as a multi handler using the `select()` function. Currently HeadHunter can receive and handle multiple socket connections from different clients (and store their file descriptors into an array), but unfortunately HeadHunter has no way to switch between them. This feature will be particularly daunting to add since I'll likely have to reformat a large portion of code. 
+The HeadHunter reverse shell handler is a viable alternative to the netcat connection handler (nc -lvnp). In fact, a large portion of the code is inspired by it. HeadHunter works with all the reverse shell payloads that netcat is compatible with. (Powershell, php, ruby, python, bash, etc.)  Unlike netcat, the plan is for HeadHunter to act as a multi handler using the `select()` function. Currently HeadHunter can receive and handle multiple socket connections from different clients (and store their file descriptors into an array), but unfortunately HeadHunter has no way to switch between them. 
 
 ## Getting Started
 After getting HeadHunter installed using the instructions in the Readme, you can officially start using it.
