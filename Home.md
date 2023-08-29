@@ -115,7 +115,7 @@ python3 -c 'import pty;pty.spawn("/bin/bash")'
 
 Now the prompt and other terminal features should be fully available, and you have yourself a fully escalated TTY reverse shell connection with your host.
 
-Of course this is just an example and walkthrough on how to get a local reverse shell connection. Until the custom payload is advanced enough I recommend only running reverse shell connections in memory through whatever method works for you. Until I add commands to the command session the included payload doesn't add anything special that a python, ruby, php, netcat, etc, reverse shell payload doesn't have.
+Of course this is just an example and walk through on how to get a local reverse shell connection. 
 
 Hopefully after reading this you have a greater understanding of the software.
 
